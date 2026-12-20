@@ -1,7 +1,7 @@
 # GeoSat 1.0.14
 GeoSat is a desktop application for finding satellite scenes, checking available assets and downloading selected data. A local Python service hosts the browser interface. The optical workflow can use post-acquisition validity masks to select additional scenes within an attempt budget. Separate screening and integrity checks support product inspection.
 
-This private source snapshot accompanies manuscript V17 Final. The application and interface files retain the original portable distribution layout under runtime/. Windows binaries and installed Python libraries are excluded. See RELEASE_REVIEW.md for limitations.
+This source snapshot accompanies manuscript V17 Final. The application and interface files retain the original portable distribution layout under runtime/. Windows binaries and installed Python libraries are excluded. See RELEASE_REVIEW.md for limitations.
 
 ## Run from source on Windows
 Use 64-bit Python 3.12 in a clean directory. In PowerShell, from the directory containing this README, run the following commands. Windows validation is documented in TESTING.md. Author-reported Windows interactive checks are documented in TESTING.md.
@@ -33,7 +33,7 @@ The tables directory contains 25 research CSV files. Asset_register.csv uses pat
 For the Windows verification workflow see TESTING.md and run Check_Windows.cmd from an extracted copy. Browser testing is separate.
 
 ## License
-Original GeoSat software is licensed under MIT (see LICENSE). Third-party components and research data are not relicensed by this notice. See RIGHTS_SCOPE.md. This remains a private review package.
+Original GeoSat software is licensed under MIT (see LICENSE). Third-party components and research data are not relicensed by this notice. See RIGHTS_SCOPE.md. This repository is publicly available.
 
 See THIRD_PARTY_NOTICES.md for the external index inventory, attribution and unresolved publication restrictions.
 

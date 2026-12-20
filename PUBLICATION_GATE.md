@@ -27,7 +27,7 @@ Gate 4 is satisfied for the reported manual source startup scope only. Formal CF
 
 ## Pre-publication update - 2026-12-20
 
-- GeoSat 1.0.14 is hosted in a private GitHub repository.
+- GeoSat 1.0.14 is hosted in a public GitHub repository.
 - Repository: https://github.com/Mohamed-A-Abdelkader/GeoSat
 - V17 Final is the designated reference manuscript.
 - All 264 SHA-256 entries passed before documentation updates.
@@ -36,7 +36,7 @@ Gate 4 is satisfied for the reported manual source startup scope only. Formal CF
 - Citation metadata include ORCID and repository URL.
 - Gate 4 is satisfied within the author-reported R8 verification scope.
 - Gate 1 documentation is managed by the owner.
-- Gate 2 rights confirmation and Gate 6 owner approval remain pending.
+- Gate 2 rights confirmation and Gate 6 public release approval were provided by the author on 2026-12-20.
 - No new runtime tests or scientific experiments are claimed.
 - Existing technical and licensing limitations remain applicable.
 - No public release or DOI has been issued.
