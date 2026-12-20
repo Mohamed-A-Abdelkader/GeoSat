@@ -16,3 +16,19 @@ The frozen portable ZIP SHA-256 is b96f86deeec094ae034c0e0e001dd9999818926301465
 
 ## R6 documentation review
 See THIRD_PARTY_NOTICES.md for the official provider terms and actual index inventory. Compilation provenance remains unresolved; public release is not authorized by this review.
+
+## Pre-publication update - 2026-12-20
+
+- GeoSat 1.0.14 is hosted in a private GitHub repository.
+- Repository: https://github.com/Mohamed-A-Abdelkader/GeoSat
+- V17 Final is the designated reference manuscript.
+- All 264 SHA-256 entries passed before documentation updates.
+- Gitleaks 8.30.1 directory and Git history scans detected no secrets within the scan scope.
+- CFF 1.2.0 schema validation passed using cffconvert 2.0.0.
+- Citation metadata include ORCID and repository URL.
+- Gate 4 is satisfied within the author-reported R8 verification scope.
+- Gate 1 documentation is managed by the owner.
+- Gate 2 rights confirmation and Gate 6 owner approval remain pending.
+- No new runtime tests or scientific experiments are claimed.
+- Existing technical and licensing limitations remain applicable.
+- No public release or DOI has been issued.

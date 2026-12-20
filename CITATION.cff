@@ -6,4 +6,20 @@ type: software
 authors:
   - family-names: "Abdelkader"
     given-names: "Mohamed A."
+    orcid: "https://orcid.org/0009-0000-2245-1249"
+repository-code: "https://github.com/Mohamed-A-Abdelkader/GeoSat"
 license: MIT
+abstract: >-
+  GeoSat is a desktop application for multisensor satellite
+  data discovery, acquisition, and quality verification.
+  It supports mask-guided coverage recovery through
+  post-acquisition validity assessment and additional
+  scene selection within a defined attempt budget.
+keywords:
+  - Remote sensing
+  - Satellite data acquisition
+  - Multisensor satellite data
+  - Mask-guided coverage recovery
+  - Quality verification
+  - Geospatial software
+  - Earth observation

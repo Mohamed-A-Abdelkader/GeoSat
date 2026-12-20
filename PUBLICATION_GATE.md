@@ -24,3 +24,19 @@ Date: 2026-12-20. Private review only.
 On 2026-12-20 the author reported successful manual checks on Windows using the R7 source package: main interface, map display, AOI drawing, Sentinel-2 search, scene selection, preview, and Arabic/English switching. This is author-reported evidence, not an automated run or independently observed session. No new download or performance result is claimed.
 
 Gate 4 is satisfied for the reported manual source startup scope only. Formal CFF validation remains pending: the official schema could not be retrieved in this environment. YAML parsing and basic field checks passed. Gates 1, 2, 5 and 6 remain open. No public release authorized or performed.
+
+## Pre-publication update - 2026-12-20
+
+- GeoSat 1.0.14 is hosted in a private GitHub repository.
+- Repository: https://github.com/Mohamed-A-Abdelkader/GeoSat
+- V17 Final is the designated reference manuscript.
+- All 264 SHA-256 entries passed before documentation updates.
+- Gitleaks 8.30.1 directory and Git history scans detected no secrets within the scan scope.
+- CFF 1.2.0 schema validation passed using cffconvert 2.0.0.
+- Citation metadata include ORCID and repository URL.
+- Gate 4 is satisfied within the author-reported R8 verification scope.
+- Gate 1 documentation is managed by the owner.
+- Gate 2 rights confirmation and Gate 6 owner approval remain pending.
+- No new runtime tests or scientific experiments are claimed.
+- Existing technical and licensing limitations remain applicable.
+- No public release or DOI has been issued.

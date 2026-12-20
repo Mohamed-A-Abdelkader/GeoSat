@@ -1,10 +1,10 @@
 # GeoSat 1.0.14
 GeoSat is a desktop application for finding satellite scenes, checking available assets and downloading selected data. A local Python service hosts the browser interface. The optical workflow can use post-acquisition validity masks to select additional scenes within an attempt budget. Separate screening and integrity checks support product inspection.
 
-This private source snapshot accompanies manuscript V16. The application and interface files retain the original portable distribution layout under runtime/. Windows binaries and installed Python libraries are excluded. See RELEASE_REVIEW.md for limitations.
+This private source snapshot accompanies manuscript V17 Final. The application and interface files retain the original portable distribution layout under runtime/. Windows binaries and installed Python libraries are excluded. See RELEASE_REVIEW.md for limitations.
 
 ## Run from source on Windows
-Use 64-bit Python 3.12 in a clean directory. In PowerShell, from the directory containing this README, run the following commands. Windows validation is documented in TESTING.md. Interactive startup still needs separate verification.
+Use 64-bit Python 3.12 in a clean directory. In PowerShell, from the directory containing this README, run the following commands. Windows validation is documented in TESTING.md. Author-reported Windows interactive checks are documented in TESTING.md.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -28,7 +28,7 @@ Set-Location ..
 ```
 
 ## Research evidence
-The tables directory contains the 25 V16 CSVs. Asset_register.csv uses paths relative to the separate V16 publication package, which includes the artwork. The reproducibility directory supplies the archived recovery inputs, selected scene IDs and masks. The verifier runs three offline checks with NumPy and Pillow and compares the two generated CSVs with archived results. It does not rerun scene selection. Full provider imagery and remaining operational experiments require separate access. See TESTING.md, checks.txt and pytest-results.txt for review runs.
+The tables directory contains 25 research CSV files. Asset_register.csv uses paths relative to the separate publication package, which includes the artwork. The reproducibility directory supplies the archived recovery inputs, selected scene IDs and masks. The verifier runs three offline checks with NumPy and Pillow and compares the two generated CSVs with archived results. It does not rerun scene selection. Full provider imagery and remaining operational experiments require separate access. See TESTING.md, checks.txt and pytest-results.txt for review runs.
 
 For the Windows verification workflow see TESTING.md and run Check_Windows.cmd from an extracted copy. Browser testing is separate.
 
