@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version of GeoSat used in your research."
+title: GeoSat
+version: "1.0.14"
+type: software
+authors:
+  - family-names: "Abdelkader"
+    given-names: "Mohamed A."
+license: MIT

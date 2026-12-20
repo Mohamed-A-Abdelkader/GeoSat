@@ -1,0 +1,7 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><title>GeoSat Desktop 1.0.14</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="logo.svg"><link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand" dir="ltr"><img width="39" src="logo.svg"><b>GeoSat</b> Desktop <small>1.0.14</small></div><div class="controls"><button id="projects"></button><button id="jobs"></button><button id="night">◐</button><button id="lang">English</button><button id="settings"></button></div></header>
+<main><aside><nav id="steps"></nav><article id="card"></article><footer><div id="msg" role="status"></div><div class="row"><button id="back"></button><button class="primary" id="next"></button></div></footer></aside>
+<section class="map-workspace"><div class="map-viewport"><div id="map" dir="ltr"></div><div class="map-overlay"><div class="toolbar" id="tools"></div><div id="badge" role="status" hidden></div></div><div id="warn" hidden></div><div id="mapPanel" class="map-panel" hidden></div></div><div class="map-status"><div class="coordinate-group" dir="ltr"><span id="coords" aria-live="off"></span><button type="button" id="coordinateFormat" title="Switch coordinate display format">DMS</button></div><span id="areaReadout" hidden></span></div></section></main>
+<input id="file" type="file" accept=".geojson,.json,.kml,.kmz,.zip" hidden>
+<dialog id="modal"></dialog>
+<script src="leaflet.js"></script><script src="app.js"></script></body></html>

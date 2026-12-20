@@ -1,0 +1,26 @@
+Python 3.12.16
+v24.24.0
+test_date_entry_109.js
+PASS: manual date parsing (ISO, DD-MMM-YYYY, DMY, Arabic digits, invalid dates)
+test_hyperion_map_114.js
+PASS: 631-scene map fixture, event callbacks, page jumps, overlap picker, blue checkbox, gold deselection, persistent red focus, multiple selections, map fallback, dedicated pane and EMIT isolation.
+test_hyperion_ui.js
+PASS: Hyperion scene cards, actual USGS product options, availability, coverage, recommendation, selected product, Arabic/English localization
+PASS: Hyperion band naming and quality controls, consolidated NASA Earthdata card, and permission-aware USGS connection status
+PASS: Async Hyperion search opens preview with pending catalog choice; no automatic recommendation
+test_hyperion_ui_111.js
+PASS: responsive calendar positioning, EMIT unavailable labels, functional screening and filename controls
+test_hyperion_ui_112.js
+PASS: all-intersection option, report export without toast, scene preview paging, all-footprint rendering, EMIT selected-only map behavior.
+test_smart_date_defaults.js
+PASS: sensor-specific date starts, automatic Windows-local current end date, sensor switching and date clamping
+test_stability_ui_113.js
+PASS: click-to-result page navigation without selection change, overlap geometry/hole test, all-level and optional verification controls.
+test_ui_104.js
+PASS: DMS parsing, round trip, seconds carry, negative coordinates, invalid input, area-only summary, hole area, Arabic/English output, EMIT card generation, selection, online/unauthenticated estimates
+PASS: diagnostic report is compact, useful and redacts credentials/tokens/signed URLs
+216 comparisons, 72 validation rows, exact matched budgets, 32 descriptive rows
+72 masks, 720,000 cell comparisons, zero mismatches
+{'AOI_cells': 200177, 'both': 200146, 'only1': 19, 'only2': 12, 'remaining': 0, 'mismatches': 0}
+CSV match tables/TableS17_Recovery_paired_outcomes.csv
+CSV match reproducibility/Synthetic_mask_independent_recheck.csv

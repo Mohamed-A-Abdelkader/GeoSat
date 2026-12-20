@@ -1,0 +1,6 @@
+condition,cases,accepted,correct,rejected
+valid,5,5,5,0
+empty,5,0,5,5
+html,5,0,5,5
+truncated,5,0,5,5
+invalid_header,5,0,5,5

@@ -1,0 +1,2 @@
+aoi_cells,baseline_gaps,recovery_gaps,scene1_valid,scene2_valid,both_valid,scene1_only,scene2_only,neither,gap_mask_disagreement
+200177,177,0,200165,200158,200146,19,12,0,0

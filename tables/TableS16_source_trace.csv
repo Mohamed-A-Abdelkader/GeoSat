@@ -1,0 +1,31 @@
+claim,source file,function or region,source lines,evidence scope
+Local HTTP service,app.py,Handler/main,1176–1249,Static source
+JSON frontend API,ui/app.js,api,203–208,Static source
+Catalogue and preflight routing,app.py,api,1110–1129,Static source
+General execution dispatch,app.py,launch,1131–1174,Static source
+Persistent general queue,jobs.py,Queue,10–38,Static source
+Conventional catalogue search/core providers,core.py,search,239–269,Static source
+Spherical area and per-item footprint,core.py,search,282–329,Static source
+Selected-footprint summary,app.py,api coverage,1121–1123,Static source
+General score and suggestion,core.py,search,329–386,Static source
+Ordinary preflight,preflight.py,assets/access/inspect,7–71,Static source
+EMIT weighting,hyper_review.py,annotate,84–125,Static source
+EMIT signature preflight,hyper_review.py,_check/preflight,127–174,Static source
+EMIT route,app.py,api hyperspectralSearch/emitDownload,791–830,Static source
+Hyperion route,app.py,_hyperion_scene_search,360–374,Static source
+Hyperion classification,spectral_quality.py,classify_hyperion_band,43–105,Static source
+Hyperion file verification and processing,hyperion.py,_stream_download/_process_hyperion_product,1740–1853;1999–2178,Static source
+Hyperion CSV reporting,hyperion.py,_download_worker_single,3130–3140,Static source
+Recovery grid,quality.py,grid,12–22,Static source
+Recovery candidate ranking and stopping,recovery.py,Recovery,9–68,Static source
+Final selection / gaps,recovery.py,finish/select,69–95,Static source
+General validity masks / screening,edition.py,screening,155–222,Static source
+ASTER L1T SWIR detector,quality.py,inspect,28–83,Static source
+ASTER requested-band accept path,quality.py,screen,110–157,Static source
+General FFT and correlation,multi.py,assess,113–193,Static source
+Resume transfer,edition.py,transfer,23–61,Static source
+Full raster validation,safety113.py,raster_validate,39–46,Static source
+EMIT variable sample,hyperspectral.py,_netcdf_science,162–191,Static source
+EMIT component orchestration,hyperspectral.py,download_emit_granules,428–472,Static source
+Mosaic staging and native assignment,core.py,mosaic/_mosaic_stage,424–495,Static source
+Mosaic call and merged-only cleanup,core.py,run,585–632,Static source

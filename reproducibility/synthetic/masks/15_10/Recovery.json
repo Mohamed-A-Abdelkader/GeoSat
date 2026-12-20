@@ -1,0 +1,21 @@
+{
+  "extra": 10,
+  "limit": 10,
+  "expanded": false,
+  "coverage": 99.62,
+  "reason": "candidate_limit",
+  "candidate": "7",
+  "missing_pixels": 38,
+  "selected": [
+    "9",
+    "0",
+    "1",
+    "5",
+    "6",
+    "3",
+    "11",
+    "8",
+    "2",
+    "10"
+  ]
+}

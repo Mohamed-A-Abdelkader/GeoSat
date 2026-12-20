@@ -1,0 +1,28 @@
+GeoSat 1.0.14 — Hyperion Map Interaction Candidate
+17 December 2026
+Base: 1.0.13, unchanged and available for rollback.
+
+Hyperion only
+- Dedicated interactive footprint pane above the AOI, road and place layers.
+  Clicks on footprint paths now navigate to the exact scene; a geographic
+  hit-test on map clicks also resolves displayed polygons where appropriate.
+- Overlapping footprints offer an acquisition picker with date and ID.
+- Search-result navigation works across pages. Map and card preview clicks
+  do not implicitly add the scene to the download selection.
+- Gold: available; blue: selected for download; red: active preview.
+  Checking/unchecking the active scene clears its preview focus and shows
+  the new selection color immediately. Multiple selected scenes are blue.
+- Show scene footprint zooms to the actual polygon and turns it red.
+  Clicking a non-control part of a result card highlights it without zoom.
+  Active preview survives ordinary map pan/zoom and result redraw/paging.
+- Selected footprints paint after unselected footprints, and the active
+  footprint paints last. Map legend localized in Arabic and English.
+- Release the Hyperion canvas when leaving its preview so it does not
+  intercept map clicks in other modes. EMIT original colors and selected-only
+  behavior preserved. No changes to provider or download algorithms.
+
+Verification: 8 JavaScript scripts including a 631-scene interaction fixture;
+126 Python regressions and local HTTP integration with mock provider.
+A real Chromium smoke test could not run because the executable was missing.
+Windows visual confirmation of the new mouse/pointer interaction is pending.
+Extract to a separate directory and keep 1.0.13.

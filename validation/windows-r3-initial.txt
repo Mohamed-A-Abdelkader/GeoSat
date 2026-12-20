@@ -1,0 +1,16 @@
+GeoSat 1.0.14 | Windows 11 | Python 3.12.10
+Package files PASS (256)
+Dependencies PASS
+Self-test PASS
+Mock HTTP FAIL
+Python regression FAIL 1 failed 124 passed 1 skipped 79 warnings
+Evidence PASS
+test_date_entry_109.js PASS
+test_hyperion_map_114.js PASS
+test_hyperion_ui.js PASS
+test_hyperion_ui_111.js PASS
+test_hyperion_ui_112.js PASS
+test_smart_date_defaults.js PASS
+test_stability_ui_113.js PASS
+test_ui_104.js PASS
+Browser interaction is a separate test. See TESTING.md.

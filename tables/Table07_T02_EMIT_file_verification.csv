@@ -1,0 +1,4 @@
+type,filename,size,sha256,size_match,hash_match,variable,shape,dimensions,dtype,elements_read,full_variable_read,expected_shape_match,manifest_status
+RFL,EMIT_L2A_RFL_001_20240923T113334_2426708_004.nc,1851070534,2b7242cd8a78dc005b28ccf18442d2b02ddd08f022dfaf8871688ba5550a2d18,True,True,reflectance,1280 × 1242 × 285,"downtrack, crosstrack, bands",float32,453081600,True,True,downloaded_parallel_range
+RFLUNCERT,EMIT_L2A_RFLUNCERT_001_20240923T113334_2426708_004.nc,1851070546,66c08c92fa80369fb8f70dfaa6a736b5fe4858fd7a6a459a8178091c561268a9,True,True,reflectance_uncertainty,1280 × 1242 × 285,"downtrack, crosstrack, bands",float32,453081600,True,True,downloaded_parallel_range
+MASK,EMIT_L2A_MASK_001_20240923T113334_2426708_004.nc,48996456,e139463c8ab536a1f44a9010d65b5f3dc96e4b1563fd7d88d6fda43ebdb0c387,True,True,mask,1280 × 1242 × 8,"downtrack, crosstrack, bands",float32,12718080,True,True,already_verified
