@@ -38,3 +38,9 @@ Original GeoSat software is licensed under MIT (see LICENSE). Third-party compon
 See THIRD_PARTY_NOTICES.md for the external index inventory, attribution and unresolved publication restrictions.
 
 See PUBLICATION_GATE.md for the R7 audit and remaining release gates.
+
+## Archived release and citation
+
+GeoSat v1.0.14 is archived on Zenodo.
+
+DOI: https://doi.org/10.5281/zenodo.25463638
